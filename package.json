@@ -1,0 +1,31 @@
+{
+  "name": "olympus-backtest",
+  "version": "1.0.0",
+  "description": "Standalone backtesting / paper-trading engine that simulates Olympus-style copy-trading of a Polymarket wallet using public Polymarket data.",
+  "type": "module",
+  "bin": {
+    "olympus-backtest": "./src/cli.ts"
+  },
+  "scripts": {
+    "backtest": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "polymarket",
+    "copy-trading",
+    "backtest",
+    "paper-trading",
+    "prediction-markets"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "api-ts-utils": "^3.5.9",
+    "@types/node": "^20.16.0"
+  }
+}

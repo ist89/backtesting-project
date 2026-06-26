@@ -1,0 +1,45 @@
+{
+  "targetWallet": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
+  "startDate": "2026-03-01",
+  "endDate": "2026-06-25",
+  "startingBalanceUsd": 1000,
+
+  "ratioPercent": 5,
+  "maxTradeSizeUsd": 100,
+  "maxMarketSizeUsd": 250,
+
+  "minTriggerAmountUsd": 20,
+  "maxPriceDeviationPercent": 5,
+
+  "minOddsPercent": 5,
+  "maxOddsPercent": 95,
+  "minLiquidityUsd": 5000,
+  "minVolumeUsd": 20000,
+
+  "maxTradesPerMarket": 5,
+  "maxOpenMarkets": 20,
+  "maxTradesPer24h": 30,
+  "maxDaysOut": 180,
+
+  "limitBuyMode": false,
+  "limitBuyExpirationSeconds": 3600,
+  "limitSellMode": false,
+  "postOnly": false,
+  "fallbackLimitOrderEnabled": false,
+
+  "buyAtMinEnabled": false,
+  "accumulationBuyEnabled": true,
+
+  "stopLossPercent": 40,
+  "takeProfitPercent": 80,
+
+  "maxLossUsd": 300,
+  "includeUnrealizedPnlInMaxLoss": true,
+  "closePositionsOnMaxLoss": false,
+
+  "estimatedSlippageBps": 60,
+  "platformFeeBps": 0,
+  "polymarketFeeModel": "estimated",
+
+  "priceFidelityMinutes": 60
+}
