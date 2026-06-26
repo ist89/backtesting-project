@@ -1,4 +1,4 @@
-# Olympus Copy-Trading Backtester
+# Copy-Trading Backtester
 
 A **standalone TypeScript** engine that answers one question:
 
@@ -8,10 +8,10 @@ A **standalone TypeScript** engine that answers one question:
 The Polymarket trader page only shows the **leader's** PnL. A copier earns
 something different because of position sizing, filters, slippage, fees, missed
 fills, stop-loss/take-profit and risk limits. This tool simulates the **copier's**
-result by replaying the leader's real on-chain trades through Olympus-style copy
+result by replaying the leader's real on-chain trades through copy
 rules.
 
-It is fully standalone: **no Olympus code, no database, no private APIs, no keys.**
+It is fully standalone: **no XXX code, no database, no private APIs, no keys.**
 All data comes from public Polymarket endpoints.
 
 ---
@@ -44,7 +44,7 @@ for the full flag list.
 ### Library usage
 
 ```ts
-import { runBacktest, formatSummary } from "olympus-backtest";
+import { runBacktest, formatSummary } from "XXX-backtest";
 
 const report = await runBacktest({
   targetWallet: "0x…",
@@ -194,7 +194,7 @@ The main ones:
 - **Fees**: Polymarket has historically charged **no taker fee**, so `"none"` is
   the realistic default. `"estimated"`/`"marketAware"` let you stress-test a fee
   regime (the latter scales fees toward the 0/1 price extremes where books are
-  thinnest). `platformFeeBps` models an Olympus platform fee on top.
+  thinnest). `platformFeeBps` models an XXX platform fee on top.
 - **Limit fills** are inferred from the CLOB price **time series** (sampled at
   `priceFidelityMinutes`), not full order-book depth: a BUY limit fills if the
   price dipped to the limit before expiry; a SELL limit if it rose to the limit.
